@@ -16,9 +16,13 @@ in tempo reale da tutto il team.
 ## Note di installazione
 
 - **Windows**: l'app si aggiorna da sola quando esce una nuova versione.
-- **macOS**: l'app non è firmata con certificato Apple — al primo avvio usare
-  **tasto destro → Apri**. Quando è disponibile un aggiornamento l'app lo
-  segnala e rimanda a questa pagina.
+- **macOS**: l'app non è firmata con certificato Apple, quindi al primo avvio
+  viene bloccata. Sblocco (una sola volta): apri l'app → **Impostazioni di
+  Sistema → Privacy e Sicurezza** → in fondo, **"Apri comunque"** → conferma.
+  In alternativa da Terminale:
+  `xattr -dr com.apple.quarantine /Applications/Fleetly.app`
+  Quando è disponibile un aggiornamento l'app lo segnala e rimanda a questa
+  pagina.
 
 ## Supporto
 
